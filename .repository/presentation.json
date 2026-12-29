@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "Desktop app for scanning and updating local Git repositories in bulk.",
+  "icon": "icon.png"
+}
